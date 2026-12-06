@@ -1,14 +1,16 @@
 {
   "notifications": [
-    {"type": "google", "from": "Google", "subject": "Google アカウントのセキュリティ通知（Apple iPhone での新しいログイン）", "snippet": "Apple iPhone デバイスで、あなたの Google アカウントへの新しいログインが検出されました。ご自身によるものであれば、何もする必要はありません。（再設定用アドレス宛のコピー）", "date": "2026-12-05 09:56", "messageId": "1a243b3ac781741b"},
-    {"type": "google", "from": "Google", "subject": "Google アカウントが復元されました", "snippet": "アカウントのご利用を再開いただきありがとうございます。誰かが変更を行ったためにアカウントがロックされたと考えられる場合は、アカウントを確認し、保護してください。（再設定用アドレス宛のコピー）", "date": "2026-12-05 09:56", "messageId": "1a243b3a896d14bf"}
+    {"type": "google", "from": "Google", "subject": "セキュリティ通知（Apple iPhone での新しいログイン）", "snippet": "Apple iPhone デバイスで、あなたの Google アカウントへの新しいログインが検出されました。ご自身によるものであれば、何もする必要はありません。ログインに心当たりがない場合は…", "date": "2026-12-06 07:46", "messageId": "1a24862da26e50df"},
+    {"type": "google", "from": "Google", "subject": "Google アカウントが復元されました", "snippet": "アカウントのご利用を再開いただきありがとうございます。誰かが変更を行ったためにアカウントがロックされたと考えられる場合は、アカウントを確認し、保護してください。", "date": "2026-12-06 07:46", "messageId": "1a24862d44e594e9"},
+    {"type": "newsletter", "from": "日経クロステック PC/モバイルメール", "subject": "INFOBAR ZERO登場に歓喜／「日本をAIネーティブに」と掲げる米Motorola：日経クロステック PC/モバイルメール", "snippet": "TeamsにAcrobatを追加／サイバー攻撃、NTTは通信サービス停止の選択肢も提起／「Power Apps」の基本操作を体験／Wi-Fi 7の魅力とは？／Microsoft 365障害、企業が12月中に確認すべき2点 など", "date": "2026-12-07 06:05", "messageId": "1a24d2d634ecaf5e"},
+    {"type": "newsletter", "from": "日経ビジネス Editor's EYE", "subject": "NTTの「破壊者」猛反発退けた哲学／Umios社長「世界トップ10へ」 - 日経ビジネス（12/7）", "snippet": "元ヤン社長、ホワイト企業全国1位の改革／3次会のセクハラで労災認定 Editor's EYE 2026.12.7 熊野 信一郎 日経ビジネス編集長", "date": "2026-12-07 05:32", "messageId": "1a24d0e98242636b"}
   ],
   "sources": {
     "google": 2,
     "ScanNetSecurity": 0,
-    "日経BP / 日経クロステック": 0,
+    "日経BP / 日経クロステック": 2,
     "ISACA東京支部": 0,
     "ISC2 Japan": 0
   },
-  "updated": "2026-12-06 06:13"
+  "updated": "2026-12-07 06:12"
 }
