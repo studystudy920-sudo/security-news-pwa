@@ -1,16 +1,33 @@
 {
   "notifications": [
-    {"type": "google", "from": "Google", "subject": "セキュリティ通知（Apple iPhone での新しいログイン）", "snippet": "Apple iPhone デバイスで、あなたの Google アカウントへの新しいログインが検出されました。ご自身によるものであれば、何もする必要はありません。ログインに心当たりがない場合は…", "date": "2026-12-06 07:46", "messageId": "1a24862da26e50df"},
-    {"type": "google", "from": "Google", "subject": "Google アカウントが復元されました", "snippet": "アカウントのご利用を再開いただきありがとうございます。誰かが変更を行ったためにアカウントがロックされたと考えられる場合は、アカウントを確認し、保護してください。", "date": "2026-12-06 07:46", "messageId": "1a24862d44e594e9"},
-    {"type": "newsletter", "from": "日経クロステック PC/モバイルメール", "subject": "INFOBAR ZERO登場に歓喜／「日本をAIネーティブに」と掲げる米Motorola：日経クロステック PC/モバイルメール", "snippet": "TeamsにAcrobatを追加／サイバー攻撃、NTTは通信サービス停止の選択肢も提起／「Power Apps」の基本操作を体験／Wi-Fi 7の魅力とは？／Microsoft 365障害、企業が12月中に確認すべき2点 など", "date": "2026-12-07 06:05", "messageId": "1a24d2d634ecaf5e"},
-    {"type": "newsletter", "from": "日経ビジネス Editor's EYE", "subject": "NTTの「破壊者」猛反発退けた哲学／Umios社長「世界トップ10へ」 - 日経ビジネス（12/7）", "snippet": "元ヤン社長、ホワイト企業全国1位の改革／3次会のセクハラで労災認定 Editor's EYE 2026.12.7 熊野 信一郎 日経ビジネス編集長", "date": "2026-12-07 05:32", "messageId": "1a24d0e98242636b"}
+    {"type": "newsletter", "from": "日経ビジネス Editor's EYE", "subject": "ホンダ社長に49歳の「ミスターSDV」／読書経営を組織の力に - 日経ビジネス（12/8）", "snippet": "23区家賃、4割で引き上げ／フクダ電子不正追及のカナメCIOを直撃。危機のたびに自らを変え、成長につなげてきたのがホンダです…", "date": "2026-12-08 05:32", "messageId": "1a25234d61441e12"},
+    {"type": "newsletter", "from": "日経ビジネス Update 夕刊", "subject": "インフロニア岐部社長とデリダの哲学／破壊者と呼ばれたNTT澤田会長 - 日経ビジネス（12/7）", "snippet": "AI株に振り回される銅価格／3次会のセクハラで労災認定。インフロニア岐部社長「人手不足でもうかってよいのか」…", "date": "2026-12-07 17:15", "messageId": "1a24f92b0a53b4c8"},
+    {"type": "newsletter", "from": "IT注目記事 by 日経クロステック", "subject": "日本生命、830億円かけた営業DXの全貌／ネットワーク図は要素の位置に意味を持たせる：日経クロステック IT注目記事メール", "snippet": "Microsoft 365障害の補償、申し出不要の契約も／DXは辛気臭い業務改革より攻めの方が簡単／富士通がLLM新構造、サーバー構築時GPUを10分の1に…", "date": "2026-12-07 16:36", "messageId": "1a24f6ed45071d50"},
+    {"type": "newsletter", "from": "IT最新ニュース by 日経クロステック", "subject": "Microsoft 365障害の補償、販売店で分かれる手続き／富士通がLLM新構造、サーバー構築時GPUを10分の1に：日経クロステック IT最新ニュースメール", "snippet": "業務AI「AWS Quick」にオフィスソフト機能追加／楽天証券の情報漏洩原因、顧客データを加工せず検証に／日本生命、830億円かけた営業DXの全貌…", "date": "2026-12-07 12:32", "messageId": "1a24e8f1cf267fbd"},
+    {"type": "newsletter", "from": "日経ビジネス Update 号外", "subject": "12/10（木）開催　AI時代の経営者はどう決断すべきか　AI企業5社に学ぶ「未来と経営」 - 日経ビジネス（12/7）", "snippet": "12/16無料開催 イトーキ、パナなどAI活用先進事例発表／1/23・24リベラルアーツ講座…", "date": "2026-12-07 12:21", "messageId": "1a24e854f77c4ee3"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "【開催間近！】AIの最前線を1日でつかみ、経営の「次の一手」を考えませんか【12/10】", "snippet": "Claude・Gemini・Microsoft 365 Copilotから、日本発のPreferred Networks、Sakana AIまで、国内外のAI開発をリードする経営幹部が一堂に会します…", "date": "2026-12-07 11:37", "messageId": "1a24e5ce0600bcce"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "経営人材にリベラルアーツが必要な理由とは●楠木建氏・澤田純氏らと対話を通じて考える【1/23-24】", "snippet": "AIが分析し、選択肢まで示す時代にも、経営に「正解」はありません。何をAIに任せ、何を人間が担うのか…", "date": "2026-12-07 11:37", "messageId": "1a24e5cd60581b3f"},
+    {"type": "newsletter", "from": "日経クロステック Activeメール", "subject": "不正取引の特定から顧客別サポートまで、AI活用で先行する証券会社の業務変革：日経クロステック Active", "snippet": "なぜ銀行業界でAI格差が広がったのか？／サヨナラ「時代遅れのCRM」／折り畳みスマホ普及へサムスンが新機軸／AWSの経路制御ソフトが3割速く送れる秘訣…", "date": "2026-12-07 09:39", "messageId": "1a24df118144647b"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "回答者全員にAmazonギフトカード進呈！ AI導入検討度とIT投資優先度に関する実態調査【日経BP Topics】", "snippet": "日経クロステック Active読者の皆様を対象に AI導入検討度とIT投資優先度に関する実態調査 ご協力のお願い…", "date": "2026-12-07 09:38", "messageId": "1a24deff3038a99f"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "カード決済の異議申し立て対応にAIを活用、不正の検知や解決の迅速化を支援【日経BP Topics】", "snippet": "顧客からのクレームに適切に対処する、1350人調査が示す現実とAIによる解決策…", "date": "2026-12-07 09:36", "messageId": "1a24dee81053592c"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "独シーメンスがサービス依頼の94％を自動処理、AI活用で進む社内ポータル刷新【日経BP Topics】", "snippet": "10社にみるAI時代の社内ポータル刷新、Siemensが94％自動化した業務とは？…", "date": "2026-12-07 09:33", "messageId": "1a24debb201f6b07"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "電子契約ツール導入後も改善しない効率、基幹システムとの「管理の断絶」が問題に【日経BP Topics】", "snippet": "電子契約ツールの落とし穴、業務効率化が期待ほど進まない理由とその解決策…", "date": "2026-12-07 08:43", "messageId": "1a24dbe00bf84346"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "エージェント型AI導入の成否はデータ次第、確立すべき6つの要件とは【日経BP Topics】", "snippet": "エージェント型AIの成果引き出す「データの完全性」、確立すべき6つの要件…", "date": "2026-12-07 08:42", "messageId": "1a24dbc7cc99f1bc"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "【最終受付中】建設未来プロジェクト【BPセミナー】", "snippet": "必見！木造建築＆持続可能なまちづくり。好評につき、期間限定で見逃し配信中…", "date": "2026-12-07 08:39", "messageId": "1a24db9d092a15a3"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "AIを導入して終わりとなる企業と、真の事業価値につなげる企業の違いとは？【日経BP Mail】", "snippet": "「進行する、AIのコモディティ化。企業は競争力をどう確立するか？」AIを導入したこと自体が競争優位にならず…", "date": "2026-12-07 08:38", "messageId": "1a24db981dc933f1"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "【資料ダウンロード特典あり】AIで業務を刷新できる6分野とは、ユースケースをビジネス機能別に解説【日経BP Topics】", "snippet": "成果が出るAI活用とは？ サプライチェーン管理など6分野のユースケースで解説…", "date": "2026-12-07 08:37", "messageId": "1a24db87ef7ba796"},
+    {"type": "newsletter", "from": "ScanNetSecurity", "subject": "Scan BASIC [2026-12-07 Vol.1650-1/1] AI が攻めてくる時代、勝負を決めるのは", "snippet": "【発行人からのお知らせ】運営企業イードが提供するECシステム「marble ASP」への不正アクセスにより、利用企業2社のECサイトでクレジットカード情報および個人情報が流出した可能性…", "date": "2026-12-07 08:24", "messageId": "1a24dac6c4ae85d5"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "水冷サーバー/データセンターの最新動向を総括、AIの高発熱に挑む直接液冷の現在地【日経BP Mail】", "snippet": "AIの普及でCPUやGPUの消費電力は高まり続け、データセンターの発熱と冷却は避けて通れない経営課題に…", "date": "2026-12-07 07:51", "messageId": "1a24d8dca224da36"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "インシデントはAIエージェントが自動解決、セキュリティ担当の日常業務を刷新する【日経BP Topics】", "snippet": "AIエージェントが自律的にインシデント解決、セキュリティへの活用を動画解説…", "date": "2026-12-07 07:49", "messageId": "1a24d8c1df13faf4"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "Amazonギフトカード1000円分が抽選で当たる！ ネットワークの自律化に関する実態調査【日経BP Topics】", "snippet": "日経クロステック Active 会員の皆様を対象に ネットワークの自律化に関する実態調査 ご協力のお願い…", "date": "2026-12-07 07:48", "messageId": "1a24d8b8f0fee3dd"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "「2027年問題」後のSAP活用、システム／ビジネスの状況をリアルタイム把握【日経BP Topics】", "snippet": "経営陣のためのオブザーバビリティ（可観測性）獲得策。システム異常もビジネス状況もリアルタイムで把握…", "date": "2026-12-07 07:45", "messageId": "1a24d886d878954b"},
+    {"type": "newsletter", "from": "日経クロステック Activeメール", "subject": "復旧まで1カ月以上の悪夢、被害が急増するランサム攻撃への万全な備えは？：日経クロステック Active", "snippet": "Amazonギフトカード1000円分が当たる！／Wordでデニム生地？／人材育成の仕組みを作る難しさ／早期退職迷うなら「ステイ」…", "date": "2026-12-07 07:39", "messageId": "1a24d82ec7ae1b08"},
+    {"type": "newsletter", "from": "IT最前線 by 日経クロステック", "subject": "日本生命、830億円かけた営業DXの全貌　現場巻き込み4.5万人の働き方刷新：日経クロステック IT最前線", "snippet": "どこに何があるか分からないネットワーク図を改良／DXは辛気臭い業務改革より攻めの方が簡単…", "date": "2026-12-07 07:15", "messageId": "1a24d6da95b0532d"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "1年でサービス解約率が2割も低下、レノボが採用した顧客向け導入支援策【日経BP Topics】", "snippet": "解約率を1年で2割減、レノボが世界400社超に展開するDaaSサービスの舞台裏…", "date": "2026-12-07 06:45", "messageId": "1a24d51566c30aa1"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "AIエージェントの実装は難しい？ データ・人材・セキュリティの「壁」を克服【日経BP Topics】", "snippet": "AIエージェント導入は意外と簡単？ 解決すべき課題と実現までの成功ステップ…", "date": "2026-12-07 06:44", "messageId": "1a24d507af49034c"},
+    {"type": "newsletter", "from": "日経BP総研 Mail", "subject": "【視聴無料】文科省事業●高校と専門学校一貫の職業教育プログラムで地域人材育成【日経BP総研 Mail】", "snippet": "『文科省の高・専接続事業で開発したプログラムの成果と展望』オンラインセミナー開催…", "date": "2026-12-07 06:41", "messageId": "1a24d4e0d48d81c4"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "【生成AI大賞あり】生成AI導入で成果が出ない？ 実装の壁を越える戦略と実践知を学ぶ【BPセミナー】", "snippet": "生成AIはこの1年で実証実験の段階を越え、企業の実業務に浸透し始めました。一方で、導入しただけでは成果に結び付かず…", "date": "2026-12-07 06:41", "messageId": "1a24d4dd86320037"},
+    {"type": "newsletter", "from": "日経BPメール", "subject": "「机を持たない従業員」の不満を解消、製造業の現場を変える生産性向上策【日経BP Topics】", "snippet": "従業員の6割がデジタルツールに不満、製造現場が納得する業務効率化…", "date": "2026-12-07 06:40", "messageId": "1a24d4cdf0e664ca"}
   ],
-  "sources": {
-    "google": 2,
-    "ScanNetSecurity": 0,
-    "日経BP / 日経クロステック": 2,
-    "ISACA東京支部": 0,
-    "ISC2 Japan": 0
-  },
-  "updated": "2026-12-07 06:12"
+  "updated": "2026-12-08 06:15"
 }
