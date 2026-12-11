@@ -1,6 +1,204 @@
 {
   "feeds": [
     {
+      "title": "お知らせ：CyberNewsFlash「F5 BIG-IP Access Policy Managerにおけるリモートコード実行につながる脆弱性（CVE-2026-145717）について」",
+      "url": "https://www.jpcert.or.jp/newsflash/2026121101.html",
+      "summary": "",
+      "date": "2026-12-11",
+      "source": "JPCERT/CC",
+      "language": "日本語",
+      "category": "alert"
+    },
+    {
+      "title": "お知らせ：2027年度「リース（機材）契約の業者選定」に関する入札のご案内",
+      "url": "https://www.jpcert.or.jp/solicitation/",
+      "summary": "",
+      "date": "2026-12-11",
+      "source": "JPCERT/CC",
+      "language": "日本語",
+      "category": "alert"
+    },
+    {
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "summary": "",
+      "date": "2026-12-11",
+      "source": "JPCERT/CC",
+      "language": "日本語",
+      "category": "alert"
+    },
+    {
+      "title": "東芝テック製複合機における安全ではない初期設定の問題",
+      "url": "https://jvn.jp/vu/JVNVU95465400/",
+      "summary": "東芝テック株式会社が提供する複数の複合機には、安全ではない初期設定の問題が存在します。",
+      "date": "2026-12-11",
+      "source": "JVN",
+      "language": "日本語",
+      "category": "vuln"
+    },
+    {
+      "title": "GROWIにおける権限チェックの欠如の脆弱性",
+      "url": "https://jvn.jp/jp/JVN08613919/",
+      "summary": "株式会社GROWIが提供するGROWIには、権限チェックの欠如の脆弱性が存在します。",
+      "date": "2026-12-11",
+      "source": "JVN",
+      "language": "日本語",
+      "category": "vuln"
+    },
+    {
+      "title": "Siemens製品に対するアップデート（2026年12月）",
+      "url": "https://jvn.jp/vu/JVNVU94213869/",
+      "summary": "Siemensから各製品向けのアドバイザリが公表されました。",
+      "date": "2026-12-11",
+      "source": "JVN",
+      "language": "日本語",
+      "category": "vuln"
+    },
+    {
+      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）",
+      "url": "https://jvn.jp/vu/JVNVU95366678/",
+      "summary": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
+      "date": "2026-12-11",
+      "source": "JVN",
+      "language": "日本語",
+      "category": "vuln"
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was pat",
+      "date": "2026-12-11",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product it",
+      "date": "2026-12-11",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a rep",
+      "date": "2026-12-11",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuousl",
+      "date": "2026-12-11",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which",
+      "date": "2026-12-11",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519",
+      "date": "2026-12-11",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "date": "2026-12-11",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+      "date": "2026-12-11",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+      "date": "2026-12-11",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+      "url": "https://isc.sans.edu/diary/rss/33606",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "date": "2026-12-11",
+      "source": "SANS ISC",
+      "language": "英語",
+      "category": "analysis"
+    },
+    {
+      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33604",
+      "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability wa",
+      "date": "2026-12-11",
+      "source": "SANS ISC",
+      "language": "英語",
+      "category": "analysis"
+    },
+    {
+      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33602",
+      "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s earlier diary. &#xd;",
+      "date": "2026-12-11",
+      "source": "SANS ISC",
+      "language": "英語",
+      "category": "analysis"
+    },
+    {
+      "title": "プログラミングを原点に、セキュリティの新たな可能性を切り拓くSecureKernel代表取締役・岩城拓海氏が語る起業の背景と今後 ～サイバーセキュリティにおける経営層と現場の「共通言語」を目指して～ - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiRDQ2NXNDX013X0dqcDNBYi0xdXRfWEdZTkRQME1vcVo2d2RKQnJtR3oxQnlCbEtFVWozZ0NpbTk0cmVCMm1vZEdQd09Hczc5SVlvc25iNlU4bm9jZEE?oc=5",
+      "summary": "プログラミングを原点に、セキュリティの新たな可能性を切り拓くSecureKernel代表取締役・岩城拓海氏が語る起業の背景と今後 ～サイバーセキュリティにおける経営層と現場の「共通言語」を目指して～&nbsp;&nbsp;沖縄タイムス社",
+      "date": "2026-12-11",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "東京都「サイバーセキュリティ対策促進助成金（第3回）」の活用支援・個別相談を開始 企業リリース - 日刊工業新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiR3FlSU9ucEdkaUoxUGdLZHR2ZUlDU2VqczFpVFYyYU0xWWMtTWJnbFFud1IzVHZ2MjJzUHJoalRMbEN6bGowRHNuU0lVeGhxaWp2STlTaFc?oc=5",
+      "summary": "東京都「サイバーセキュリティ対策促進助成金（第3回）」の活用支援・個別相談を開始 企業リリース&nbsp;&nbsp;日刊工業新聞",
+      "date": "2026-12-11",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "「サイバーセキュリティセミナー」を北海道にて開催します。【２０２６年１２月２２日（火）】 - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XM083cElPYW8wclFhQUJodWVwTWlYNjB2X0tpMjJfLTVvRnBFLWlueUZWRTFDV3dFcUdMRUNaMmdJR0t6TmhHcV9nX2FDak9hNHBGUk5zWHNSTUhMb2UzXzd2cjJJZjN3YzdPTUdXUUlqQWt3bjhCcHBiaw?oc=5",
+      "summary": "「サイバーセキュリティセミナー」を北海道にて開催します。【２０２６年１２月２２日（火）】&nbsp;&nbsp;産経ニュース",
+      "date": "2026-12-11",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
       "title": "お知らせ：JPCERT/CC Eyes「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」",
       "url": "https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html",
       "summary": "",
@@ -19,8 +217,8 @@
       "category": "alert"
     },
     {
-      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
       "summary": "",
       "date": "2026-12-10",
       "source": "JPCERT/CC",
@@ -28,11 +226,11 @@
       "category": "alert"
     },
     {
-      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
       "summary": "",
       "date": "2026-12-10",
-      "source": "JPCERT/CC",
+      "source": "IPA",
       "language": "日本語",
       "category": "alert"
     },
@@ -91,108 +289,225 @@
       "category": "vuln"
     },
     {
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only ser",
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the ",
       "date": "2026-12-10",
       "source": "The Hacker News",
       "language": "英語",
       "category": "news"
     },
     {
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said ",
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.",
       "date": "2026-12-10",
       "source": "The Hacker News",
       "language": "英語",
       "category": "news"
     },
     {
-      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2",
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop mal",
       "date": "2026-12-10",
       "source": "The Hacker News",
       "language": "英語",
       "category": "news"
     },
     {
-      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131",
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and O",
       "date": "2026-12-10",
       "source": "The Hacker News",
       "language": "英語",
       "category": "news"
     },
     {
-      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-      "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate ne",
       "date": "2026-12-10",
       "source": "Bleeping Computer",
       "language": "英語",
       "category": "news"
     },
     {
-      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-      "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has open",
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
       "date": "2026-12-10",
       "source": "Bleeping Computer",
       "language": "英語",
       "category": "news"
     },
     {
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-      "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix",
       "date": "2026-12-10",
       "source": "Bleeping Computer",
       "language": "英語",
       "category": "news"
     },
     {
-      "title": "政府 サイバー脅威に対応「全分野演習」 参加企業は1000超（テレビ朝日系（ANN）） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyaGllODUzOTFHeGwzUWl3bFBPeVA4RlVlSnRGUm5nMHVaWmNsNEJfbW9FZmgtZnVXdG14M3pVbWVmXzdRMVY3eC1TOGFKQXc4N3U4bDlxRXpCN1daSjRaV1dFNVZERTl4LWYxanMxa2l0S1Jaa3NBX1F3RnUzU3M?oc=5",
-      "summary": "政府 サイバー脅威に対応「全分野演習」 参加企業は1000超（テレビ朝日系（ANN））&nbsp;&nbsp;Yahoo!ニュース",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+      "date": "2026-12-10",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affec",
+      "date": "2026-12-10",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+      "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AW",
+      "date": "2026-12-10",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+      "date": "2026-12-10",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33600",
+      "summary": "&#xd; UPDATE: Microsoft just released a new, out-of-band patch for IIS. This patch &#x2a;sounds&#x2a; more like an update to IIS2BLEED than a variation of NemesIIS. BUT... Microsoft states that this i",
+      "date": "2026-12-10",
+      "source": "SANS ISC",
+      "language": "英語",
+      "category": "analysis"
+    },
+    {
+      "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33598",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "date": "2026-12-10",
+      "source": "SANS ISC",
+      "language": "英語",
+      "category": "analysis"
+    },
+    {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptogr",
+      "date": "2026-12-10",
+      "source": "CISA",
+      "language": "英語",
+      "category": "alert"
+    },
+    {
+      "title": "Systerel S2OPC",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC &gt;=1.0.0|&lt;1.7.4 (CVE",
+      "date": "2026-12-10",
+      "source": "CISA",
+      "language": "英語",
+      "category": "alert"
+    },
+    {
+      "title": "Sunhillo Sureline",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following ve",
+      "date": "2026-12-10",
+      "source": "CISA",
+      "language": "英語",
+      "category": "alert"
+    },
+    {
+      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine mod",
+      "date": "2026-12-10",
+      "source": "CISA",
+      "language": "英語",
+      "category": "alert"
+    },
+    {
+      "title": "Dynon SkyView HDX EFIS",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the ",
+      "date": "2026-12-10",
+      "source": "CISA",
+      "language": "英語",
+      "category": "alert"
+    },
+    {
+      "title": "Sungrow Logger1000A",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credenti",
+      "date": "2026-12-10",
+      "source": "CISA",
+      "language": "英語",
+      "category": "alert"
+    },
+    {
+      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Editio",
+      "date": "2026-12-10",
+      "source": "CISA",
+      "language": "英語",
+      "category": "alert"
+    },
+    {
+      "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The fo",
+      "date": "2026-12-10",
+      "source": "CISA",
+      "language": "英語",
+      "category": "alert"
+    },
+    {
+      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as “Neme",
+      "date": "2026-12-10",
+      "source": "CISA",
+      "language": "英語",
+      "category": "alert"
+    },
+    {
+      "title": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結 - Sakana AI",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtZGk2bUIzbk5OYVhOeV9Dd0ZKbTFWdVZ1WnRkNkFlcXdYSlJWQ210ZDJCVGRUdkVMYVI2czFoZVJKbGpfZUlLa0lfbw?oc=5",
+      "summary": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結&nbsp;&nbsp;Sakana AI",
       "date": "2026-12-10",
       "source": "Google News JP",
       "language": "日本語",
       "category": "news"
     },
     {
-      "title": "日本マイクロソフト、法人向けサイバーセキュリティ相談窓口を開設。無償アセスメントも提供 - 株式会社インプレス",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15TUt6TzZtTEtqWTJPc0pCdWlEa0lBOXhWcXRTMzVpU21BZUVvRDZ6V0tPT0E0WklqbXlETjRUZHRNYmpPMXUzRmlaQmlQVDJKbXA1cHJuWGJlYlc4UGEwVUx5cw?oc=5",
-      "summary": "日本マイクロソフト、法人向けサイバーセキュリティ相談窓口を開設。無償アセスメントも提供&nbsp;&nbsp;株式会社インプレス",
+      "title": "サイバー犯罪への対応力強化！サイバーセキュリティ競技会開催 神奈川県警（tvkニュース（テレビ神奈川）） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93MGJGcWtOWW1mMndqYzR6eVNHTzdCdThMdWltZ1ZWckphTV9yNFE2QmF0akNUSmdoNGNBSmxmbmZaM2YxWTNlM0RfU3Y3U0J1RE83Mjh5aXpRaF9rSi1pbVIwMDFWVHBZLXE3RGVhRGJhX2pVdWFkbHVDeTFLTUk?oc=5",
+      "summary": "サイバー犯罪への対応力強化！サイバーセキュリティ競技会開催 神奈川県警（tvkニュース（テレビ神奈川））&nbsp;&nbsp;Yahoo!ニュース",
       "date": "2026-12-10",
       "source": "Google News JP",
       "language": "日本語",
       "category": "news"
     },
     {
-      "title": "防衛サイバーセキュリティ市場：戦略的市場インテリジェンス、新興技術および長期的な成長予測 - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxc3FCckFwMUVsNzh4S2YydUVxYjA4Qy1mVUFNY25hMnhERzdEWWpoTDVUVUt0emNLeFdIZXN3NTRyejBJUFdoaFZKWkFOblNsbHA0?oc=5",
-      "summary": "防衛サイバーセキュリティ市場：戦略的市場インテリジェンス、新興技術および長期的な成長予測&nbsp;&nbsp;ZDNET Japan",
-      "date": "2026-12-10",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "プレスリリース：OrcaRouterのサイバーセキュリティチーム、OrcaCyber、560Bマルチモーダルモデル「Ling 3.2 Flash」のアブリテーション版ウェイトを公開（PR TIMES） - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zcU10RDlNRnhiQlBNM1NXM1hkZGVIV214MkVXLThkdzR6T082bmNPX212UzhFZXVpNE84alo5UlluN0d2b1R4X1dvaFh0VXJmMXdSc1h0NjhYb01EdlNlSXl0cGdLYnBS?oc=5",
-      "summary": "プレスリリース：OrcaRouterのサイバーセキュリティチーム、OrcaCyber、560Bマルチモーダルモデル「Ling 3.2 Flash」のアブリテーション版ウェイトを公開（PR TIMES）&nbsp;&nbsp;毎日新聞",
-      "date": "2026-12-10",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "Rapid7、AIの説明責任とエクスポージャー・インテリジェンスが2027年のサイバーセキュリティを左右すると予測 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ENmxGZUtiU0hDZmNTS3pFU3c5Y3B3akcwUVhKNEMyUWdTVkJ4aC01YUlFRjBCNGczc01UOWxFcWo4S2taZGZDcmRxSHBJRmhvamVVZDNWWlBncUw0emVFcEI1aFdtbldzekYyQmRTMWxBZw?oc=5",
-      "summary": "Rapid7、AIの説明責任とエクスポージャー・インテリジェンスが2027年のサイバーセキュリティを左右すると予測&nbsp;&nbsp;Infoseek",
+      "title": "【米国株】旺盛な需要が見込まれるサイバーセキュリティ。注目の3分野を分析 - マネクリ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ERnQwWXlzX1RuR0E4TEhsZHBjdGpMVW1UMmo3NlV1SGs5LXRtOFRlaGFSalFjcnVsWjYyenBIVlVDSkV3Q1hudGRVdjlPNm9zM0JEYdIBV0FVX3lxTE1sb2Z3ZV9Wem1scDRmSFFiQk1PU3pZT1hjam5od3ZLcVQzM2puS2t6NzRaWFRPQ2NGa0ZMSDBjejhhMGFGaE5hOGR0cHRjQmpGUFBxU3ZMZw?oc=5",
+      "summary": "【米国株】旺盛な需要が見込まれるサイバーセキュリティ。注目の3分野を分析&nbsp;&nbsp;マネクリ",
       "date": "2026-12-10",
       "source": "Google News JP",
       "language": "日本語",
@@ -208,9 +523,27 @@
       "category": "news"
     },
     {
-      "title": "AIがサイバー攻撃を加速：1年で攻撃のスピードが3倍に - ASCII.jp",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wU1Z6UEZCbjdSMzlGcXhRbU1FWWdWV2lEMldkM0pHUVJTWUVQcUd0MFhKMVprX3VvdUtqN1d0VXBZVXBUYnVuSmkybUh1VERSaUg5OA?oc=5",
-      "summary": "AIがサイバー攻撃を加速：1年で攻撃のスピードが3倍に&nbsp;&nbsp;ASCII.jp",
+      "title": "Rapid7、2027年のサイバーセキュリティ予測を発表。AIエージェントの統制など3つの課題を提示 12月16日にウェビナー開催 - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HTF9ScHBZdzdRbnEtQ0pwTzR0eDBycUVQSmdOQURUbEg4VzBMdkZnQU8xY2dGMjlXWkJZd2pOa01tVlp2M3c5V0w3NE5CempnOFBYQXJxNy1jSENsUG1jbWRzMHRQT1hFWU44?oc=5",
+      "summary": "Rapid7、2027年のサイバーセキュリティ予測を発表。AIエージェントの統制など3つの課題を提示 12月16日にウェビナー開催&nbsp;&nbsp;INTERNET Watch",
+      "date": "2026-12-10",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "現場は「もうクタクタ」 サイバー防御、AI時代にどう見直す？ OpenAIと国内IT大手が示す対策（ITmedia NEWS） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pSFU2YklhNEhsVWJKY0F2c2NCalJvMU5lVTR2NGJ6UW1GYjhXV2NDdTB3Rmw1MDVVc2oyd09KTld3c0RldDRzTmdzdlJqQl80OW5XSkZyX3VUNU5EbzROTFk3SW10eHZRc3ZnUV92a0lab0FUTUdUMUNtNUdra1U?oc=5",
+      "summary": "現場は「もうクタクタ」 サイバー防御、AI時代にどう見直す？ OpenAIと国内IT大手が示す対策（ITmedia NEWS）&nbsp;&nbsp;Yahoo!ニュース",
+      "date": "2026-12-10",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "Rapid7、2027年のサイバーセキュリティ予測を発表。AIエージェントの統制など3つの課題を提示 12月16日にウェビナー開催 - 千葉テレビ放送株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfc25GNzdwSE5zb25oTmRoNXRrY1hyNWJvVUtHQkVmOTNyQjZXdTk0Q0FPdTB0bGV5M0k4ZmhraHEtWVE5N25wbHFHQU1rQWE0cXJrMTRxa2VCSlp5NkNv?oc=5",
+      "summary": "Rapid7、2027年のサイバーセキュリティ予測を発表。AIエージェントの統制など3つの課題を提示 12月16日にウェビナー開催&nbsp;&nbsp;千葉テレビ放送株式会社",
       "date": "2026-12-10",
       "source": "Google News JP",
       "language": "日本語",
@@ -233,51 +566,6 @@
       "source": "JPCERT/CC",
       "language": "日本語",
       "category": "alert"
-    },
-    {
-      "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "summary": "",
-      "date": "2026-12-09",
-      "source": "IPA",
-      "language": "日本語",
-      "category": "alert"
-    },
-    {
-      "title": "PowerCMSにおけるOSコマンドインジェクションの脆弱性",
-      "url": "https://jvn.jp/jp/JVN47533099/",
-      "summary": "アルファサード株式会社が提供するPowerCMSには、OSコマンドインジェクションの脆弱性が存在します。",
-      "date": "2026-12-09",
-      "source": "JVN",
-      "language": "日本語",
-      "category": "vuln"
-    },
-    {
-      "title": "Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性",
-      "url": "https://jvn.jp/jp/JVN72414978/",
-      "summary": "Apache OpenOfficeのインストーラには、DLL読み込みに関する脆弱性が存在します。",
-      "date": "2026-12-09",
-      "source": "JVN",
-      "language": "日本語",
-      "category": "vuln"
-    },
-    {
-      "title": "Siemens製品に対するアップデート（2026年12月）",
-      "url": "https://jvn.jp/vu/JVNVU94213869/",
-      "summary": "Siemensから各製品向けのアドバイザリが公表されました。",
-      "date": "2026-12-09",
-      "source": "JVN",
-      "language": "日本語",
-      "category": "vuln"
-    },
-    {
-      "title": "orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性",
-      "url": "https://jvn.jp/vu/JVNVU94173034/",
-      "summary": "CERT/CCから本件に関するアドバイザリが公表されました。",
-      "date": "2026-12-09",
-      "source": "JVN",
-      "language": "日本語",
-      "category": "vuln"
     },
     {
       "title": "ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた",
@@ -307,128 +595,11 @@
       "category": "analysis"
     },
     {
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tra",
-      "date": "2026-12-09",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday",
-      "date": "2026-12-09",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic cont",
-      "date": "2026-12-09",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the ",
-      "date": "2026-12-09",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate.",
-      "date": "2026-12-09",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question i",
-      "date": "2026-12-09",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attacker",
       "date": "2026-12-09",
       "source": "Krebs on Security",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a securi",
-      "date": "2026-12-09",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-      "date": "2026-12-09",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-      "date": "2026-12-09",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code e",
-      "date": "2026-12-09",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks a",
-      "date": "2026-12-09",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-      "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
-      "date": "2026-12-09",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-      "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-      "date": "2026-12-09",
-      "source": "Bleeping Computer",
       "language": "英語",
       "category": "news"
     },
@@ -469,24 +640,6 @@
       "category": "alert"
     },
     {
-      "title": "《日経Robotics》サイバーセキュリティに関する緊急対策パッケージとは何か - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1teG9iSjQxbzk2VGlwVlo0eEh5Qkl1cVU4ZFM1TnExNlAyX2t6UDRHMWdhaTQ5TU9LX0dqMnp2V1R6aFdKaG9kd2xTOXRHdmJnTjNBWjE3TXVsOEIzN0RKZTlrZHVTOVY1?oc=5",
-      "summary": "《日経Robotics》サイバーセキュリティに関する緊急対策パッケージとは何か&nbsp;&nbsp;日経クロステック",
-      "date": "2026-12-09",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "「サイバーセキュリティ対策」に熱視線 企業の課題解決へ最新デジタル技術を紹介（島根・松江市） - FNNプライムオンライン",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TQ19lQ09tTVB0UDExQlJaLVVfRXBtWVpPdmNNU0tFcHBDc2lYV0pnNHN5TVVOWEN3VVYtRFZKaFRub3ZVZGw3S0tyMUpndw?oc=5",
-      "summary": "「サイバーセキュリティ対策」に熱視線 企業の課題解決へ最新デジタル技術を紹介（島根・松江市）&nbsp;&nbsp;FNNプライムオンライン",
-      "date": "2026-12-09",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
       "title": "お知らせ：JPCERT/CC Eyes「2026年に観測した攻撃グループKimsukyによる攻撃活動」",
       "url": "https://blogs.jpcert.or.jp/ja/2026/12/kimsuky.html",
       "summary": "",
@@ -516,7 +669,7 @@
     {
       "title": "NHN テコラスの管理サーバーへの不正アクセスについてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
-      "summary": "2026年12月7日、NHN テコラスはデータセンター内で運用している管理サーバーに第三者による不正なアクセスの痕跡を確認したと公表しました。ここでは関連する情報をまとめます。 一部の顧客環境でも不正アクセスを確認 NHN テコラスはデータセンター事業を手掛け、物理サーバーのフルマネージド型ホスティング「DATAHOTEL」などを提供する(出典: 14)。12月7日20時11分に掲載した第1報での",
+      "summary": "2026年12月7日、NHN テコラスはデータセンター内で運用している管理サーバーに第三者による不正なアクセスの痕跡を確認したと公表しました。ここでは関連する情報をまとめます。 MMDS 管理用サーバーへの不正アクセス メール配信サービス「MMDS」では、NHN テコラスが運用管理に使用しているサーバーで第三者による不正なアクセスの痕跡が確認され、全サービスが順次停止した。停止は12月10日15時",
       "date": "2026-12-08",
       "source": "piyolog",
       "language": "日本語",
@@ -541,123 +694,6 @@
       "category": "analysis"
     },
     {
-      "title": "Siemens Industrial Edge Management Pro/Virtual",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. Fo",
-      "date": "2026-12-08",
-      "source": "CISA",
-      "language": "英語",
-      "category": "alert"
-    },
-    {
-      "title": "Siemens Mendix OIDC Provider",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products a",
-      "date": "2026-12-08",
-      "source": "CISA",
-      "language": "英語",
-      "category": "alert"
-    },
-    {
-      "title": "CEFALY Connected",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CE",
-      "date": "2026-12-08",
-      "source": "CISA",
-      "language": "英語",
-      "category": "alert"
-    },
-    {
-      "title": "Siemens Mendix Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their ",
-      "date": "2026-12-08",
-      "source": "CISA",
-      "language": "英語",
-      "category": "alert"
-    },
-    {
-      "title": "Siemens Industrial Edge",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing",
-      "date": "2026-12-08",
-      "source": "CISA",
-      "language": "英語",
-      "category": "alert"
-    },
-    {
-      "title": "Schneider Electric Oracle Java SE and OpenJDK",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java",
-      "date": "2026-12-08",
-      "source": "CISA",
-      "language": "英語",
-      "category": "alert"
-    },
-    {
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonl",
-      "date": "2026-12-08",
-      "source": "CISA",
-      "language": "英語",
-      "category": "alert"
-    },
-    {
-      "title": "Hitachi Energy RTU500 series CMU",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-      "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integri",
-      "date": "2026-12-08",
-      "source": "CISA",
-      "language": "英語",
-      "category": "alert"
-    },
-    {
-      "title": "CISA Malcolm",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execu",
-      "date": "2026-12-08",
-      "source": "CISA",
-      "language": "英語",
-      "category": "alert"
-    },
-    {
-      "title": "前場に注目すべき3つのポイント～ソフトウエアやサイバーセキュリティ株にシフト～ - 株探",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ub1JKZDNWX1NLRXBFTHBZbnhhWlFrUUR6eTFwUTlabE4yS04yUmxfZk5MT2VNbDJnZ0JiZEVaUDIyeF9SYjhIYlgyMkxJWWFybTROLVNxbHpYZU5XX3lCTw?oc=5",
-      "summary": "前場に注目すべき3つのポイント～ソフトウエアやサイバーセキュリティ株にシフト～&nbsp;&nbsp;株探",
-      "date": "2026-12-08",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
-      "url": "https://isc.sans.edu/diary/rss/33584",
-      "summary": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work w",
-      "date": "2026-12-07",
-      "source": "SANS ISC",
-      "language": "英語",
-      "category": "analysis"
-    },
-    {
-      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-      "url": "https://isc.sans.edu/diary/rss/33582",
-      "summary": "If you&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat lands",
-      "date": "2026-12-07",
-      "source": "SANS ISC",
-      "language": "英語",
-      "category": "analysis"
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-      "url": "https://isc.sans.edu/diary/rss/33580",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "date": "2026-12-07",
-      "source": "SANS ISC",
-      "language": "英語",
-      "category": "analysis"
-    },
-    {
       "title": "AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
       "summary": "2026年12月5日、OpenAIとAnthropicは両社の研究者がインターネットを守る暗号の一部の弱点をそれぞれ別に見つけたと公表しました。これに先立ち米政府は耐量子暗号への移行の加速を求め、ブラウザや認証局も対応を前倒ししています。ここでは関連する情報をまとめます。 AI企業が開示した暗号解析の進展とは何か OpenAIとAnthropicは12月5日、共同声明を公表。両社の研究者がここ数か",
@@ -665,24 +701,6 @@
       "source": "piyolog",
       "language": "日本語",
       "category": "analysis"
-    },
-    {
-      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-      "url": "https://isc.sans.edu/diary/rss/33578",
-      "summary": "A new major Wireshark version was released: version 5.&#xd;",
-      "date": "2026-12-06",
-      "source": "SANS ISC",
-      "language": "英語",
-      "category": "analysis"
-    },
-    {
-      "title": "お知らせ：JPCERT/CC Eyes「cjdnsを悪用したバックドア「CJDoor」」",
-      "url": "https://blogs.jpcert.or.jp/ja/2026/12/cjdoor.html",
-      "summary": "",
-      "date": "2026-12-04",
-      "source": "JPCERT/CC",
-      "language": "日本語",
-      "category": "alert"
     },
     {
       "title": "Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた",
@@ -700,15 +718,6 @@
       "date": "2026-12-04",
       "source": "piyolog",
       "language": "日本語",
-      "category": "analysis"
-    },
-    {
-      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-      "url": "https://isc.sans.edu/diary/rss/33576",
-      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s BASE64 decoder ca",
-      "date": "2026-12-04",
-      "source": "SANS ISC",
-      "language": "英語",
       "category": "analysis"
     },
     {
@@ -744,15 +753,6 @@
       "summary": "",
       "date": "2026-11-30",
       "source": "IPA",
-      "language": "日本語",
-      "category": "alert"
-    },
-    {
-      "title": "お知らせ：JPCERT/CC ベストレポーター賞 2026",
-      "url": "https://www.jpcert.or.jp/award/best-reporter-award/2026.html",
-      "summary": "",
-      "date": "2026-11-27",
-      "source": "JPCERT/CC",
       "language": "日本語",
       "category": "alert"
     },
@@ -1139,5 +1139,5 @@
       "category": "news"
     }
   ],
-  "updated": "2026/12/10 18:20:16"
+  "updated": "2026/12/11 19:50:20"
 }
