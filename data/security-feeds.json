@@ -1,12 +1,282 @@
 {
   "feeds": [
     {
+      "title": "OpenSSLの脆弱性に関するアップデート（2026年12月22日）",
+      "url": "https://jvn.jp/vu/JVNVU99579794/",
+      "summary": "OpenSSL ProjectからOpenSSL Security Advisory [22nd December 2026]が公開されました。",
+      "date": "2026-12-23",
+      "source": "JVN",
+      "language": "日本語",
+      "category": "vuln"
+    },
+    {
+      "title": "アジャイルなフレームワーク更新で最新の脅威に対処するMITRE ATT&CKアップデート - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xNEJ3Zk02MjRvQkdWUVZ5YnBIM0pQaXpzbWJmaF9oYzM1NDg5dzlzdUFaQlpYVmluT0dHRXIxbnZmQjlwLXN1dThYc3QzdGhwejZfNA?oc=5",
+      "summary": "アジャイルなフレームワーク更新で最新の脅威に対処するMITRE ATT&CKアップデート&nbsp;&nbsp;ASCII.jp",
+      "date": "2026-12-23",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "summary": "",
+      "date": "2026-12-22",
+      "source": "JPCERT/CC",
+      "language": "日本語",
+      "category": "alert"
+    },
+    {
+      "title": "Movable Typeにおける複数の脆弱性",
+      "url": "https://jvn.jp/jp/JVN87281170/",
+      "summary": "シックス・アパート株式会社が提供するMovable Typeには、複数の脆弱性が存在します。",
+      "date": "2026-12-22",
+      "source": "JVN",
+      "language": "日本語",
+      "category": "vuln"
+    },
+    {
+      "title": "WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性",
+      "url": "https://jvn.jp/jp/JVN76673568/",
+      "summary": "Yoast BVが提供するWordPress用プラグインYoast SEO Freeには、権限チェック欠如の脆弱性が存在します。",
+      "date": "2026-12-22",
+      "source": "JVN",
+      "language": "日本語",
+      "category": "vuln"
+    },
+    {
+      "title": "NHK ONEへの不正アクセスについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/230245",
+      "summary": "2026年12月22日、NHKは配信サービス「NHK ONE」のアカウントを管理するシステムが不正アクセスを受け、個人情報が漏えいしたと公表しました。ここでは関連する情報をまとめます。 本人の操作なしでパスワード再設定 NHK ONEアカウントはサービスの利用に使うもので、世帯で1つ登録し家族で共有する(出典: 4)。不正アクセスの流れは次のとおり。 12月21日午後11時すぎから、アカウントを管",
+      "date": "2026-12-22",
+      "source": "piyolog",
+      "language": "日本語",
+      "category": "analysis"
+    },
+    {
+      "title": "マイナポータル関連システムへの不正アクセスについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554",
+      "summary": "2026年12月22日、デジタル庁はマイナポータルから手続きできる電子申請関連のシステムへの不正アクセスを検知し、対象のシステムを停止したと公表しました。ここでは関連する情報をまとめます。 電子申請に使う2システムを停止 デジタル庁は12月19日、マイナポータルから手続きできる「自治体への電子申請システム」と「法人設立等ワンストップサービス」への不正アクセスを検知した。同日中に両システムを停止し、",
+      "date": "2026-12-22",
+      "source": "piyolog",
+      "language": "日本語",
+      "category": "analysis"
+    },
+    {
+      "title": "「Movable Type」の脆弱性CVE-2026-144980などについてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215112",
+      "summary": "2026年12月22日、Movable Typeを開発するシックス・アパートは4件の脆弱性を修正したバージョンの提供を開始し、このうちCVE-2026-144980を悪用した攻撃を観測していると公表しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? Movable TypeのリスティングフレームワークとData APIで4件の脆弱性が確認された。悪用が観測されているのはDa",
+      "date": "2026-12-22",
+      "source": "piyolog",
+      "language": "日本語",
+      "category": "analysis"
+    },
+    {
+      "title": "iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/182340",
+      "summary": "2026年12月21日、セキュリティ企業は悪用の報告が相次ぐiPhone向けの攻撃ツール「Coruna」「DarkSword」による新たな攻撃を確認したと公表しました。ここでは関連する情報をまとめます。 CorunaとDarkSwordとは何か CorunaとDarkSwordはiOSの複数の脆弱性を組み合わせ、Webページの読み込みをきっかけにiPhoneへ侵入する攻撃ツール(エクスプロイトキッ",
+      "date": "2026-12-22",
+      "source": "piyolog",
+      "language": "日本語",
+      "category": "analysis"
+    },
+    {
+      "title": "skills .sh の人気上位を偽スキルが占めた LeaderboardCoup についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/152809",
+      "summary": "2026年12月21日、Vercelは同社が運営するAIエージェント用スキルのディレクトリ skills.sh で、人気スキルと同名の悪意あるスキルがランキングの上位に載っていたと公表しました。偽スキルは Windows 向けの情報窃取型マルウェアを配るためのもので、ここでは関連する情報をまとめます。 LeaderboardCoupとは何か LeaderboardCoupはJFrogによる名称で、",
+      "date": "2026-12-22",
+      "source": "piyolog",
+      "language": "日本語",
+      "category": "analysis"
+    },
+    {
       "title": "三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631",
       "summary": "2026年12月21日、三井住友信託銀行は確定拠出年金(DC)と積立貯蓄等の顧客向けに提供している「三井住友信託ライフガイド」が第三者による不正アクセスを受け、顧客情報の一部が外部に漏えいした可能性があると公表しました。ここでは関連する情報をまとめます。 ライフガイドへの不正アクセス 三井住友信託ライフガイドはDCの資産残高や運用商品情報等の案内、積立貯蓄等の申込みのためにインターネットで提供され",
       "date": "2026-12-22",
       "source": "piyolog",
       "language": "日本語",
+      "category": "analysis"
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even ",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aik",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropi",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language mode",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhtt",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally retu",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS s",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants sin",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have ",
+      "date": "2026-12-22",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "date": "2026-12-22",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies",
+      "date": "2026-12-22",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "date": "2026-12-22",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam",
+      "date": "2026-12-22",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from ",
+      "date": "2026-12-22",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "date": "2026-12-22",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "date": "2026-12-22",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "date": "2026-12-22",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "date": "2026-12-22",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "summary": "Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s ",
+      "date": "2026-12-22",
+      "source": "SANS ISC",
+      "language": "英語",
       "category": "analysis"
     },
     {
@@ -19,18 +289,90 @@
       "category": "analysis"
     },
     {
-      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう（ITmedia NEWS） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lQTRZUE5uOW5zRzVWNXpoN0d4QXF5X2R2azg0QnRzQTJoWlpaTkpoRjJxdExMcUdUaTg0OGgzQXhJNzg0OUZpTzlJRllfYVBVVUQydk02cngyUzkyZEJpUmhQTnBfLXpKSWZMd2dnbVR6OHVjcDVScTFLVExxWlE?oc=5",
-      "summary": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう（ITmedia NEWS）&nbsp;&nbsp;Yahoo!ニュース",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerab",
+      "date": "2026-12-22",
+      "source": "CISA",
+      "language": "英語",
+      "category": "alert"
+    },
+    {
+      "title": "政府のサイバーセキュリティ対策チームきょう発足 ホワイトハッカー含む140人前後で略称“WISH” - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54c3BybEZBQnQzLW40dV9rSmZDRWN1Tmlib0J0U0tPbnktTFMta2VvNmNQcU9vdUhfN3pqcUl5MUR1amFFdWhhR2xaRWN3Vy1HQWRQMGFIOA?oc=5",
+      "summary": "政府のサイバーセキュリティ対策チームきょう発足 ホワイトハッカー含む140人前後で略称“WISH”&nbsp;&nbsp;TBS NEWS DIG",
       "date": "2026-12-22",
       "source": "Google News JP",
       "language": "日本語",
       "category": "news"
     },
     {
-      "title": "「説明できないAIは使えない」 クラウドストライク、2027年のサイバーセキュリティ業界予測を発表 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWdnlxbHNuUkUtaDlvQ0syWS10VjZzeFR3OFpQQ2p0WEVISmVfY2VpYTZHZ0pSUUwxYnpYb0dEM0Y3UFhBY2ltWmNORXRWTThzSWF2NUhQcWtWSTZ5NVpkRC05aE5jSlBMQnhuRHd6UDN0Zw?oc=5",
-      "summary": "「説明できないAIは使えない」 クラウドストライク、2027年のサイバーセキュリティ業界予測を発表&nbsp;&nbsp;ITmedia",
+      "title": "経産省所管 サイバーセキュリティ トップガン人材チーム「WISH」立ち上げ（2026年12月22日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mcEtuejFLWi1xM3ppd1FtSkpDZFhLSGRoNUJnQmFtNHlrRzZXay1DUFBsalZyZ0lxRUlJOWNzOUFDdWtsbUgxZWVEbG1XNGVXLVV0Tkc5Q1A4OXdKVFFBbEk4b1dJZWh0YVQ1N2V4amZ1X0pWWGxUbHhHY3A?oc=5",
+      "summary": "経産省所管 サイバーセキュリティ トップガン人材チーム「WISH」立ち上げ（2026年12月22日掲載）｜日テレNEWS NNN&nbsp;&nbsp;日テレNEWS NNN",
+      "date": "2026-12-22",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "経産相、AIで模擬攻撃する140人前後の政府チーム「WISH」をIPAに発足、先に弱点を探す（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPV1NtQzVyT3hucTJGWEJkUWlOR1lyMkdSUlhla290dTA5ZFRTVWxLcDB1V0E5SkVZZVBRWmVCMGctQjl0Sk90V1BQcjJaTDMxOEFRM08wQWtFSjRCZ2VBUkdXb0sxeXpXVWJrZHlXcEhWaUZRZ1lDOGhCNzZSZVU?oc=5",
+      "summary": "経産相、AIで模擬攻撃する140人前後の政府チーム「WISH」をIPAに発足、先に弱点を探す（ビジネス＋IT）&nbsp;&nbsp;Yahoo!ニュース",
+      "date": "2026-12-22",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "サイバーセキュリティ専門イベント「Security Days Spring 2027」全国5都市で開催（INTERNET Watch） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3RDJ5bmgwZFowUWdldnA0X1pNdTVmTl9FT1ZqaVgtY3FRUXlnLXJnSVUzRUVxeG1sWmVFclZsMElrXy1uSFVVcjVLS2xaaFVLUFZNUWR6VjNraHJsZFFPV2V6TGM2YmR2SXVjWlo3em5LRmJSbnlpQW1WVEpMd1E?oc=5",
+      "summary": "サイバーセキュリティ専門イベント「Security Days Spring 2027」全国5都市で開催（INTERNET Watch）&nbsp;&nbsp;Yahoo!ニュース",
+      "date": "2026-12-22",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "サイバーセキュリティ専門イベント「Security Days Spring 2027」全国5都市で開催 3月4日に大阪。仙台・福岡・東京・名古屋も - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mTkFnbkhkN20ybUc2MXNMRk10VVpiQ29sd09oV0N0T09UUk1scmVYVGFlemFJUU1fbXpuZk12bHZUc3dSaVRLT1prdWlrN1FHVkMxa0Y3cDJiaU13ZlRaUFo2NVFpMzJUeDgw?oc=5",
+      "summary": "サイバーセキュリティ専門イベント「Security Days Spring 2027」全国5都市で開催 3月4日に大阪。仙台・福岡・東京・名古屋も&nbsp;&nbsp;INTERNET Watch",
+      "date": "2026-12-22",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "サイバーセキュリティ専門イベント「Security Days Spring 2027」全国5都市で開催 3月4日に大阪。仙台・福岡・東京・名古屋も - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qTG5ISmJTT1lPa05KSUVGLU5lTjlVUDVUMmJfSDRDNTBUamFfWGJMc2JKLXFCc0tpNVl4THhVeWdpN2ZLcGJIa1RfVlg5ZFd2eWdsVk1LTU9OVk1mcVNEVFRRWTd3RzZLQmZRX3dBRC1vVExtYlhDRmdqYlM?oc=5",
+      "summary": "サイバーセキュリティ専門イベント「Security Days Spring 2027」全国5都市で開催 3月4日に大阪。仙台・福岡・東京・名古屋も&nbsp;&nbsp;Excite エキサイト",
+      "date": "2026-12-22",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "AIエージェントの7割がアクセス権限を過剰要求 2027年に起こるサイバーセキュリティ10の変化 - キーマンズネット",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3VkpZZ0lURXA5LW1feW83ZWpMMWhxakNPRGFrc2ZvMUQ2Q2ZOY181V3VFSkQ4ajNoOW1QYThpOHY5eXBSNWgtN2hEQWlUVjZfMV9DbkluZTNXQUh2YlowbU9jbHRZQQ?oc=5",
+      "summary": "AIエージェントの7割がアクセス権限を過剰要求 2027年に起こるサイバーセキュリティ10の変化&nbsp;&nbsp;キーマンズネット",
+      "date": "2026-12-22",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "プレスリリース：革新的なサイバーセキュリティ技術を開拓するコンテスト「NEDO Challenge, Cybersecurity Innovation」の公募を開始しました（PR TIMES） - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aWlRRX1hSRUtVVDJHV0NQZU9aaGNITmJlRHl3WUFBcFEtVGVGcUYtRC1LQXVfSGpkM0N5S1FXa1YxWEEzY1RsRklZNlQtWDhOVWU4c2tPcGxRU2lJbFVTREw5MUVVTFRo?oc=5",
+      "summary": "プレスリリース：革新的なサイバーセキュリティ技術を開拓するコンテスト「NEDO Challenge, Cybersecurity Innovation」の公募を開始しました（PR TIMES）&nbsp;&nbsp;毎日新聞",
+      "date": "2026-12-22",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "シーメンスとベリサーブ、製造業のサイバーセキュリティ強化で協業拡大 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81V09keFlBRnAtelhBOVAwT3RMVzY2a1ZjUWtGUElTczgtRGdEQzJ1OWJDTDRla1ppQWFpc1F4U1V2UlZiTGRSVVFRRHgyWlp6cWd3?oc=5",
+      "summary": "シーメンスとベリサーブ、製造業のサイバーセキュリティ強化で協業拡大&nbsp;&nbsp;ZDNET Japan",
       "date": "2026-12-22",
       "source": "Google News JP",
       "language": "日本語",
@@ -42,6 +384,15 @@
       "summary": "",
       "date": "2026-12-21",
       "source": "JPCERT/CC",
+      "language": "日本語",
+      "category": "alert"
+    },
+    {
+      "title": "「Movable Type」における複数の脆弱性について（JVN#87281170）",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+      "summary": "",
+      "date": "2026-12-21",
+      "source": "IPA",
       "language": "日本語",
       "category": "alert"
     },
@@ -73,96 +424,6 @@
       "category": "analysis"
     },
     {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer ad",
-      "date": "2026-12-21",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former ",
-      "date": "2026-12-21",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Di",
-      "date": "2026-12-21",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observe",
-      "date": "2026-12-21",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff is",
-      "date": "2026-12-21",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an",
-      "date": "2026-12-21",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yest",
-      "date": "2026-12-21",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the d",
-      "date": "2026-12-21",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30,",
-      "date": "2026-12-21",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) act",
-      "date": "2026-12-21",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, ",
@@ -175,78 +436,6 @@
       "title": "Yazio data breach exposes personal data of 26.5 million users",
       "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
       "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-      "date": "2026-12-21",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a g",
-      "date": "2026-12-21",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-      "date": "2026-12-21",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-      "date": "2026-12-21",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verif",
-      "date": "2026-12-21",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and ",
-      "date": "2026-12-21",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more th",
-      "date": "2026-12-21",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "European railway operator Eurostar discloses data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-      "date": "2026-12-21",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing",
       "date": "2026-12-21",
       "source": "Bleeping Computer",
       "language": "英語",
@@ -269,87 +458,6 @@
       "source": "SANS ISC",
       "language": "英語",
       "category": "analysis"
-    },
-    {
-      "title": "G7、中小企業のサイバーセキュリティ強化へ共同声明、政府や大企業などに連携を呼びかけ - INTERNET Watch",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZQUJoNGFRNXZvQzVBSlNYaE1YdkIteGNrUjVxM1NPS3FtbXhiVmJ4ZVNjLW5jWHVhM2c3YnFYQWh1MU1mZWMxU1FQWEtQa2hqaFBpblZoN3FPWWx2T19DTFZNWjlpWGl6aHV3?oc=5",
-      "summary": "G7、中小企業のサイバーセキュリティ強化へ共同声明、政府や大企業などに連携を呼びかけ&nbsp;&nbsp;INTERNET Watch",
-      "date": "2026-12-21",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "24時間休まないAI攻撃にどう備えるか--Arctic Wolfが予測する「レジリエンス」の時代 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXal9iTDRfNFYzUGw3T2p0R3dqZTVUc3EwVEp2R2lUQ01Zb1pvbXFNYnU1OTBlR25pZHg3LXhMVFdRM1A3MXQzeEpIVGdkMnl6MG9LRVZxV29iOHB1dDNwallRYXhUcm44QnE1ZVJxbEJDeWhSRUlDeW5MenN3VEE?oc=5",
-      "summary": "24時間休まないAI攻撃にどう備えるか--Arctic Wolfが予測する「レジリエンス」の時代&nbsp;&nbsp;Yahoo!ニュース",
-      "date": "2026-12-21",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "チェック・ポイント、2027年のサイバーセキュリティ予測を発表 - Excite エキサイト",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15cFNid2E0ZGt3RmZaeGdsUlJ2ei1xeXRXLWhRV0VkdG1Rc0pBRk44bU9WeERnWUtJZFhyWEtPQTdsREZlVnBDd2MwQ1BmSkZiYmNESmZIeC1TSGhuSUx2WG5mMVhqTGJUa2Y5Z2xMSkt4WlJB?oc=5",
-      "summary": "チェック・ポイント、2027年のサイバーセキュリティ予測を発表&nbsp;&nbsp;Excite エキサイト",
-      "date": "2026-12-21",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "プレスリリース：ペンタコン研究所、調査レポート「日本のサイバーセキュリティ市場」を公開（PR TIMES） - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tbHNVVC1Bb2FPUzNKRXQ2YjdtMGFwUmREb0NTaTZsYkdUT25MR3VQenBKVmowSEduOFhZVFgwcUlnUkRxRThqZmlPWEdyM2hOTHJEQlNaRGc1MW1DM2tNa05ycFJxUzBa?oc=5",
-      "summary": "プレスリリース：ペンタコン研究所、調査レポート「日本のサイバーセキュリティ市場」を公開（PR TIMES）&nbsp;&nbsp;毎日新聞",
-      "date": "2026-12-21",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "システムが止まっても「回復できる経営」へ | 一歩先への道しるべ ビズボヤージュ - 日経BP",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BQ0hPZFpSY3gtWGZVeVR4dmNsVzZfRUk2LUJ1VldpN2FvNzFpaTFHWTBGenVmbjlZcGFpbzJlaHAwRzNsR3d2NGVJUFNsV1M4NXBuYkxmaFVfRV9NZHBtN28zUUpyUQ?oc=5",
-      "summary": "システムが止まっても「回復できる経営」へ | 一歩先への道しるべ ビズボヤージュ&nbsp;&nbsp;日経BP",
-      "date": "2026-12-21",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "KPMGジャパン、横断組織「KPMG Cyber」を新設--AI活用でサイバーセキュリティの変革を支援 - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DdDVrVUVGaE5MNXlKdnVyeXFmbnZ2NFMwSnpYdGtxX01WX1RyVmpaa09jbnZ4ZHNmYTBEclNjOVRtMmk4V1RlQktyMXJNZF9PX1c0?oc=5",
-      "summary": "KPMGジャパン、横断組織「KPMG Cyber」を新設--AI活用でサイバーセキュリティの変革を支援&nbsp;&nbsp;ZDNET Japan",
-      "date": "2026-12-21",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "サイバーセキュリティー関連株が上昇､2027年の焦点にも - 四季報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZNUFjM2dFV1pSU0UtOFFicDFONDUzVVlCNUdoTWgwMlFxS0JrZmlaUXVLQmVyelk4VUJSaTRRWURGY1Y4X204Zl9pdTZUNTFQdTduNWpxWQ?oc=5",
-      "summary": "サイバーセキュリティー関連株が上昇､2027年の焦点にも&nbsp;&nbsp;四季報オンライン",
-      "date": "2026-12-21",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
-      "date": "2026-12-20",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "人間中心のサイバーセキュリティー（Human-Centered Cybersecurity、HCC） - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wTjFqVnpVWGJpSERELXY0d2Vyd2JYVjZXTW5talM1VktRcnBNNlZ6X3djTXRvbnBOOVpSX0Zna19QTGdnaEUwdGZnTExvR3NCMVVadEJaVFhib1dLaG9lQXhYTlo5VGdzbUdGZjRtc0pxQQ?oc=5",
-      "summary": "人間中心のサイバーセキュリティー（Human-Centered Cybersecurity、HCC）&nbsp;&nbsp;日経クロステック",
-      "date": "2026-12-20",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
     },
     {
       "title": "お知らせ：CyberNewsFlash「PHPにおける複数の脆弱性（CVE-2026-151113など）について」",
@@ -469,24 +577,6 @@
       "category": "vuln"
     },
     {
-      "title": "GroupSessionにおける複数の脆弱性",
-      "url": "https://jvn.jp/jp/JVN10589590/",
-      "summary": "日本トータルシステム株式会社が提供するGroupSessionには、複数の脆弱性が存在します。",
-      "date": "2026-12-17",
-      "source": "JVN",
-      "language": "日本語",
-      "category": "vuln"
-    },
-    {
-      "title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
-      "url": "https://jvn.jp/vu/JVNVU97767394/",
-      "summary": "CERT/CCから本件に関するアドバイザリが公表されました。",
-      "date": "2026-12-17",
-      "source": "JVN",
-      "language": "日本語",
-      "category": "vuln"
-    },
-    {
       "title": "12月に修正されたPHPの脆弱性についてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
       "summary": "2026年12月17日、PHPを開発するThe PHP Groupは5系統のセキュリティリリース(PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37)を公開し、複数の脆弱性を修正しました。ここでは関連する情報をまとめます。 どんな脆弱性が修正されたの? The PHP Groupは12月16日、17日14時から14時30分(協定世界時、日本時間23時から23時30分)に定例",
@@ -586,15 +676,6 @@
       "category": "alert"
     },
     {
-      "title": "OFFIS DCMTK",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are af",
-      "date": "2026-12-17",
-      "source": "CISA",
-      "language": "英語",
-      "category": "alert"
-    },
-    {
       "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
       "summary": "",
@@ -602,15 +683,6 @@
       "source": "IPA",
       "language": "日本語",
       "category": "alert"
-    },
-    {
-      "title": "Hinemosにおける認証不備の脆弱性",
-      "url": "https://jvn.jp/jp/JVN11272932/",
-      "summary": "株式会社NTTデータ先端技術が提供するHinemosには、認証不備の脆弱性が存在します。",
-      "date": "2026-12-16",
-      "source": "JVN",
-      "language": "日本語",
-      "category": "vuln"
     },
     {
       "title": "AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた",
@@ -625,33 +697,6 @@
       "title": "お名前 .com レンタルサーバーへの不正アクセスについてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015951",
       "summary": "2026年12月14日、GMOインターネットは「お名前.com レンタルサーバー」への第三者による不正アクセスと、「ConoHa WING」を含む全Webサーバーの停止を公表しました。ここでは関連する情報をまとめます。 一部のWebサーバーで不正アクセスの可能性を検知 経過は次のとおり。 12月12日19時50分頃、お名前.com レンタルサーバーの一部のWebサーバーで不正アクセスの可能性を検知",
-      "date": "2026-12-16",
-      "source": "piyolog",
-      "language": "日本語",
-      "category": "analysis"
-    },
-    {
-      "title": "Oracle Database の脆弱性 CVE-2026-127507(Oracle24Shell)についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015702",
-      "summary": "2026年12月15日、Oracle は Critical Security Patch Update(CSPU)で Oracle Database の XML Database に存在する脆弱性 CVE-2026-127507(通称 Oracle24Shell)を修正し、脆弱性情報を公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? Oracle Database S",
-      "date": "2026-12-16",
-      "source": "piyolog",
-      "language": "日本語",
-      "category": "analysis"
-    },
-    {
-      "title": "MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015201",
-      "summary": "2026年12月12日、セキュリティ研究者が MediaTek の Wi-Fi ドライバー mt_wifi の認証回避など複数の脆弱性を、事前の調整なしに技術解説と PoC とともに公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? 研究者は MediaTek のクローズドソースの Wi-Fi ドライバー mt_wifi に、パスワードを知らない端末が WPA2 と W",
-      "date": "2026-12-16",
-      "source": "piyolog",
-      "language": "日本語",
-      "category": "analysis"
-    },
-    {
-      "title": "ジョーシスへの不正アクセスとコロプラへの波及についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
-      "summary": "2026年12月4日、ジョーシスは「Josys」への第三者による不正アクセスで利用企業が登録した外部アプリケーション連携用のアクセスキーが窃取された可能性があると公表し、12月15日にはコロプラが、この不正アクセスで窃取された認証情報が自社の一部の業務用端末で用いられたと公表しました。ここでは関連する情報をまとめます。 連携用アクセスキーが窃取された可能性 「Josys」はジョーシスが提供するアイ",
       "date": "2026-12-16",
       "source": "piyolog",
       "language": "日本語",
@@ -685,15 +730,6 @@
       "category": "analysis"
     },
     {
-      "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33628",
-      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
-      "date": "2026-12-16",
-      "source": "SANS ISC",
-      "language": "英語",
-      "category": "analysis"
-    },
-    {
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
       "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
       "summary": "",
@@ -701,24 +737,6 @@
       "source": "JPCERT/CC",
       "language": "日本語",
       "category": "alert"
-    },
-    {
-      "title": "ランサムギャングAkiraに対する国際共同摘発についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232754",
-      "summary": "2026年12月14日、EuropolとEurojustはランサムギャング「Akira」に対する国際共同摘発を12月9日に実施したと公表しました。ここでは関連する情報をまとめます。 300超のサーバーとドメインを押収または妨害 日本、米国、英国、ドイツ、スイス、ルーマニア、スウェーデンなど13か国の当局が12月9日、EuropolとEurojustの調整の下でAkiraに対する共同行動を取った*1",
-      "date": "2026-12-15",
-      "source": "piyolog",
-      "language": "日本語",
-      "category": "analysis"
-    },
-    {
-      "title": "AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232507",
-      "summary": "2026年12月12日、AIで探索したとする脆弱性をPoCつきで週ごとに公開してきたグループ「0day Rubbish」は脆弱性探索のAIエージェント基盤「Plumb」をGitHubで公開しました。ここでは関連する情報をまとめます。 0day Rubbishとは何か GitHubのアカウント「Exploit-Garbage」で活動するグループ。2026年7月1日に公開用のリポジトリを作成し、最初の",
-      "date": "2026-12-15",
-      "source": "piyolog",
-      "language": "日本語",
-      "category": "analysis"
     },
     {
       "title": "お知らせ：制御システムセキュリティカンファレンス2027参加登録開始",
@@ -771,15 +789,6 @@
       "summary": "",
       "date": "2026-12-10",
       "source": "IPA",
-      "language": "日本語",
-      "category": "alert"
-    },
-    {
-      "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260038.html",
-      "summary": "",
-      "date": "2026-12-09",
-      "source": "JPCERT/CC",
       "language": "日本語",
       "category": "alert"
     },
@@ -842,15 +851,6 @@
       "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261120.html",
       "summary": "",
       "date": "2026-11-19",
-      "source": "IPA",
-      "language": "日本語",
-      "category": "alert"
-    },
-    {
-      "title": "【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/pre-alert20261119.html",
-      "summary": "",
-      "date": "2026-11-18",
       "source": "IPA",
       "language": "日本語",
       "category": "alert"
@@ -1139,5 +1139,5 @@
       "category": "news"
     }
   ],
-  "updated": "2026/12/22 11:36:46"
+  "updated": "2026/12/23 10:11:47"
 }
