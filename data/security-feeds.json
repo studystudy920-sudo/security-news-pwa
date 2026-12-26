@@ -1,6 +1,15 @@
 {
   "feeds": [
     {
+      "title": "Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性",
+      "url": "https://jvn.jp/jp/JVN42431444/",
+      "summary": "地方公共団体情報システム機構が提供するAndroidアプリ「JPKI利用者ソフト」には、入力リストによる制限が不十分な脆弱性が存在します。",
+      "date": "2026-12-25",
+      "source": "JVN",
+      "language": "日本語",
+      "category": "vuln"
+    },
+    {
       "title": "Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性",
       "url": "https://jvn.jp/vu/JVNVU92356658/",
       "summary": "フェンリル株式会社が提供するSleipnir Mobile for iPhone / iPadには、ユーザーインターフェースにおいて偽のアドレスバーなどを表示される脆弱性が存在します。",
@@ -8,6 +17,168 @@
       "source": "JVN",
       "language": "日本語",
       "category": "vuln"
+    },
+    {
+      "title": "復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726",
+      "summary": "2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。*1 当事者が一連の事案と説明するものや不審なアクセスの",
+      "date": "2026-12-25",
+      "source": "piyolog",
+      "language": "日本語",
+      "category": "analysis"
+    },
+    {
+      "title": "GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
+      "summary": "2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp本家のリポジ",
+      "date": "2026-12-25",
+      "source": "piyolog",
+      "language": "日本語",
+      "category": "analysis"
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. T",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target Wo",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the ",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management ",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in ",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result,",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host f",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which origi",
+      "date": "2026-12-25",
+      "source": "The Hacker News",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [",
+      "date": "2026-12-25",
+      "source": "Bleeping Computer",
+      "language": "英語",
+      "category": "news"
+    },
+    {
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "summary": "Wireshark has a new, nifty feature: distribution statistics.&#xd;",
+      "date": "2026-12-25",
+      "source": "SANS ISC",
+      "language": "英語",
+      "category": "analysis"
+    },
+    {
+      "title": "サイバーセキュリティ戦略本部 - 首相官邸",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Rzl5bzA2VURpT05ETTMwLTZhOVZVLUJpUkZmNWpheXozUnlJYm1YVEMwS0xZQml2THE1aVo5RHRvckt0cVdVRlY2NEYySUxiYzZhUlVfeDBsUklqOWFnekpQckREcDRCMTl4MnVWOA?oc=5",
+      "summary": "サイバーセキュリティ戦略本部&nbsp;&nbsp;首相官邸",
+      "date": "2026-12-25",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "製薬8社、サイバーセキュリティ対策で協力／「ベイフォータス」薬価引き下げ、定期接種化で来年4月から など｜製薬業界きょうのニュースまとめ読み（2026年12月25日） - Answers（アンサーズ）",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKV25ocmhTR3RyTmxwbGd1RW5acF9jd2FhQnY3ZFkyaW5XSFpySGRXWkVqY3N5ZHh4bEN6VDlyZVpwaThGWThsUjlJTXJVWjZNLTVQTllVZw?oc=5",
+      "summary": "製薬8社、サイバーセキュリティ対策で協力／「ベイフォータス」薬価引き下げ、定期接種化で来年4月から など｜製薬業界きょうのニュースまとめ読み（2026年12月25日）&nbsp;&nbsp;Answers（アンサーズ）",
+      "date": "2026-12-25",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "製薬8社が「製薬ISAC」設立へ、業界横断でサイバーセキュリティ対策を強化 - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPaWN1emZmRmJGYU94NEItOGstQUxoLUxoUi1hZGpGMjJNU1hSdkszdUV6RkF2dFQwSWpWRFJSRmxMM1p2aUlJQ1hfQ2JhcTZSMXVvYm1ndEd6TFNrZEgxOUhzTi1YNXg5?oc=5",
+      "summary": "製薬8社が「製薬ISAC」設立へ、業界横断でサイバーセキュリティ対策を強化&nbsp;&nbsp;マイナビニュース",
+      "date": "2026-12-25",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "製薬8社が「製薬ISAC」設立へ、業界横断でサイバーセキュリティ対策を強化 (2026年12月25日掲載) - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUZGV1Mkp2Wm1WbmctSE0zMlFTRkJrMlo0R3F4WFMxeWpnUEptajJ1VC04SzNQZFNRVTJNV01CWEtJTG5zd1JuYmtHVlV6NmhvYm5EajM0ZUg0dGR6SFE?oc=5",
+      "summary": "製薬8社が「製薬ISAC」設立へ、業界横断でサイバーセキュリティ対策を強化 (2026年12月25日掲載)&nbsp;&nbsp;ライブドアニュース",
+      "date": "2026-12-25",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
+    },
+    {
+      "title": "アイフリークモバイル[3845]：中長期成長戦略に基づくサイバーセキュリティ事業への進出に関するお知らせ 2026年12月25日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BWlRRU3BFY2Y5QWhpemJodEpVN2NSNVhmbUlnUVFFejN2WU1YRGJoNElreHJaSW1WdFZEMDRldzBHN3dwNXM2djgxTUtFZ2lURHN3aGN6cWV1NzhQbE1Zc1M2UUs1ZXZZd3c?oc=5",
+      "summary": "アイフリークモバイル[3845]：中長期成長戦略に基づくサイバーセキュリティ事業への進出に関するお知らせ 2026年12月25日(適時開示) ：日経会社情報DIGITAL&nbsp;&nbsp;日本経済新聞",
+      "date": "2026-12-25",
+      "source": "Google News JP",
+      "language": "日本語",
+      "category": "news"
     },
     {
       "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (更新)",
@@ -40,60 +211,6 @@
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi",
-      "date": "2026-12-24",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 p",
-      "date": "2026-12-24",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have k",
-      "date": "2026-12-24",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. ",
-      "date": "2026-12-24",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are liste",
-      "date": "2026-12-24",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who",
-      "date": "2026-12-24",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilitie",
       "date": "2026-12-24",
       "source": "The Hacker News",
       "language": "英語",
@@ -154,9 +271,9 @@
       "category": "news"
     },
     {
-      "title": "金融庁AIサイバー対策の「7つの重点領域」、金融機関がまず着手すべきこと（ビジネス＋IT） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPbkFTMUZfZW1wNHBxTlhRWXpNZm9yN2F3bTFDZUItYmwtTm05N1RkOHd2aVNnc19vV2FqdXM5YjFfYnB5VjVZQUhRX19EQmpOZXBYZEhYd0R0TzRnb3l1QWZhOHVBNzV5bzRaLVJsUkVmRUZ4R3NwMkRST2M3bVE?oc=5",
-      "summary": "金融庁AIサイバー対策の「7つの重点領域」、金融機関がまず着手すべきこと（ビジネス＋IT）&nbsp;&nbsp;Yahoo!ニュース",
+      "title": "AI時代、サイバーセキュリティはどう変わる？ - 中学生でホワイトハッカーに、政策提言へと広がった異色のキャリア - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LdHRBQjFLTElGUkdOWEhIa18wZ2tBVEt0V1Y1TXBnak01UVRBblB3dGRSVzBOUGFMRkNlLVRJb3ZNblFpWWZnQXFVVGQtQU1KckwtTTNjZmRiaWh4a2NhMXhCcmxPb0ZU?oc=5",
+      "summary": "AI時代、サイバーセキュリティはどう変わる？ - 中学生でホワイトハッカーに、政策提言へと広がった異色のキャリア&nbsp;&nbsp;マイナビニュース",
       "date": "2026-12-24",
       "source": "Google News JP",
       "language": "日本語",
@@ -166,33 +283,6 @@
       "title": "CISOに技術リスク管理を任せるべきではない理由：Gartner Insights Pickup（478） - ITmedia",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54OGdUWkFhY0xjbGY3cjY5UUJIOG1xaXZCN0JRcUpVMkxIUVlJdmtkSDhwMFlkb1J2ejZldVg3Yk5kb1F0eFdVSnhlT01mTDFaRGIzWjFTUlY3c212NFhEcG96UFF2c01FTGNtZ3RtTHVCdw?oc=5",
       "summary": "CISOに技術リスク管理を任せるべきではない理由：Gartner Insights Pickup（478）&nbsp;&nbsp;ITmedia",
-      "date": "2026-12-24",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "激化するサイバー攻撃に有効な「多層防御」への第一歩を詳しく解説！ - 沖縄タイムス社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWcklYNnNpd0JEWEVRVmx2NS0wYW1PRXNFUmdfZm93aDdZRTJWV2ZtZHlVcGJQZGNpUG5RNjE0MHZhYk5fSjNycXJhYUJPblZsb3JyYjJxNjM2blFRV1E?oc=5",
-      "summary": "激化するサイバー攻撃に有効な「多層防御」への第一歩を詳しく解説！&nbsp;&nbsp;沖縄タイムス社",
-      "date": "2026-12-24",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "BSIジャパン、デンソーの車両サイバーセキュリティ体制をENX VCSで審査 - マイナビニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91OURFQnB1QTFCU2ItaFJQeFdEUlVzUEtpN0FFQm05NnM3Zmd0aHk0cVBnRFpWRTk5SWo3MDA3ZGhjYTFUOUZmeUVHYUVGd050VGRUalJLNndNcGRPV0lDQ3dXbEpSNFdF?oc=5",
-      "summary": "BSIジャパン、デンソーの車両サイバーセキュリティ体制をENX VCSで審査&nbsp;&nbsp;マイナビニュース",
-      "date": "2026-12-24",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "AI攻撃の加速と情シス集中、広がる企業の防御格差--バラクーダ調査 - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rY1hNSEZKSE5ZYTZvaktQYXdwci1HajlKMks4cW1JVndVekFOdmJJVll5WUlZRERfd3A1NHdXVWJhNVVhQ0c0cmhhcUNFVEVVN0Ew?oc=5",
-      "summary": "AI攻撃の加速と情シス集中、広がる企業の防御格差--バラクーダ調査&nbsp;&nbsp;ZDNET Japan",
       "date": "2026-12-24",
       "source": "Google News JP",
       "language": "日本語",
@@ -271,33 +361,6 @@
       "category": "analysis"
     },
     {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was laun",
-      "date": "2026-12-23",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a si",
-      "date": "2026-12-23",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. Mo",
-      "date": "2026-12-23",
-      "source": "The Hacker News",
-      "language": "英語",
-      "category": "news"
-    },
-    {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
       "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
@@ -334,15 +397,6 @@
       "category": "news"
     },
     {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabil",
-      "date": "2026-12-23",
-      "source": "Bleeping Computer",
-      "language": "英語",
-      "category": "news"
-    },
-    {
       "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
       "url": "https://isc.sans.edu/diary/rss/33650",
       "summary": "Wireshark has a new feature: process metadata capture.&#xd;",
@@ -370,18 +424,18 @@
       "category": "alert"
     },
     {
-      "title": "政府、140人規模のサイバーセキュリティチーム「WISH」発足 - AIで脆弱性を探索 - マイナビニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oSkpFREdhU2RKR1BSTXdPQ0F4REtKb2dQdnpka0lmRVh2cFVGTnoza3ZEVlNBSlg3bWhiSmpwQUs5enVHZG5wXzJMMzRkYWJKQ0hRdDVBVF92NUJwLU9aNUNzWkNCSnVJ?oc=5",
-      "summary": "政府、140人規模のサイバーセキュリティチーム「WISH」発足 - AIで脆弱性を探索&nbsp;&nbsp;マイナビニュース",
+      "title": "NVIDIAのジェンスン・フアンCEOが「なぜオープンソースがAIサイバーセキュリティに重要なのか」を語る、不倫騒動の後悔と教訓も - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yczhSVl9rQWs5SWxfRU1RNnpuS2ZMS0s3YjZ2RGtqUkxsNEU5VnRTdmRDVm1VRGpLaXVJXzZSdWVXc1FWVjN5RjB5NXRJdjR4bTFod2w1S1RVZlNHR211TzltZmZzM1NYLV9jcFliTUxvaTQ?oc=5",
+      "summary": "NVIDIAのジェンスン・フアンCEOが「なぜオープンソースがAIサイバーセキュリティに重要なのか」を語る、不倫騒動の後悔と教訓も&nbsp;&nbsp;GIGAZINE",
       "date": "2026-12-23",
       "source": "Google News JP",
       "language": "日本語",
       "category": "news"
     },
     {
-      "title": "最新『業界地図』で図解､注目のサイバーセキュリティー業界 - 四季報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZMWtKa3l1bERQUFl5SG1BY1o2bHROQmFxRkxidnpTWEF1TkgtZEdFdUJSQkMwOXpoMVBZY1FDZl84bUc3N05NMVZna1B5SVhSWlZCSVlpdw?oc=5",
-      "summary": "最新『業界地図』で図解､注目のサイバーセキュリティー業界&nbsp;&nbsp;四季報オンライン",
+      "title": "OpenAI、サイバーセキュリティ特化AI「GPT-6.2 Cyber」を発表 ソースコードなしで脆弱性を発見・修正、Daybreakでも展開 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XYTBjRmtlQXk0UEFoWEFtR3R5VnlCbXRVY0M4bVhsbnBHdVgzcU5vU2hEMWpzY0pObTIwaDhSNFA4UlBKTFNsMl9LSXJkbTdpaTBJanRmNjQtSzB3NHl3QkV0cw?oc=5",
+      "summary": "OpenAI、サイバーセキュリティ特化AI「GPT-6.2 Cyber」を発表 ソースコードなしで脆弱性を発見・修正、Daybreakでも展開&nbsp;&nbsp;株式会社インプレス",
       "date": "2026-12-23",
       "source": "Google News JP",
       "language": "日本語",
@@ -408,7 +462,7 @@
     {
       "title": "マイナポータル関連システムへの不正アクセスについてまとめてみた",
       "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554",
-      "summary": "2026年12月22日、デジタル庁はマイナポータルから手続きできる電子申請関連のシステムへの不正アクセスを検知し、対象のシステムを停止したと公表しました。ここでは関連する情報をまとめます。 電子申請に使う2システムを停止 デジタル庁は12月19日、マイナポータルから手続きできる「自治体への電子申請システム」と「法人設立等ワンストップサービス」への不正アクセスを検知した。同日中に両システムを停止し、",
+      "summary": "2026年12月25日、デジタル庁はマイナポータルから手続きできる電子申請関連のシステムへの不正アクセスにより、個人情報の一部が漏えいした可能性があると公表しました。ここでは関連する情報をまとめます。 申請データ約30万人分に漏えいの可能性 デジタル庁は12月25日、マイナポータルを利用した電子申請システムと法人設立等ワンストップサービスへの外部からの不正アクセスにより、個人情報の一部が漏えいした",
       "date": "2026-12-22",
       "source": "piyolog",
       "language": "日本語",
@@ -442,15 +496,6 @@
       "category": "analysis"
     },
     {
-      "title": "三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631",
-      "summary": "2026年12月21日、三井住友信託銀行は確定拠出年金(DC)と積立貯蓄等の顧客向けに提供している「三井住友信託ライフガイド」が第三者による不正アクセスを受け、顧客情報の一部が外部に漏えいした可能性があると公表しました。ここでは関連する情報をまとめます。 ライフガイドへの不正アクセス 三井住友信託ライフガイドはDCの資産残高や運用商品情報等の案内、積立貯蓄等の申込みのためにインターネットで提供され",
-      "date": "2026-12-22",
-      "source": "piyolog",
-      "language": "日本語",
-      "category": "analysis"
-    },
-    {
       "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
       "url": "https://isc.sans.edu/diary/rss/33648",
       "summary": "Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s ",
@@ -478,24 +523,6 @@
       "category": "alert"
     },
     {
-      "title": "政府のサイバーセキュリティ対策チームきょう発足 ホワイトハッカー含む140人前後で略称“WISH” - TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54c3BybEZBQnQzLW40dV9rSmZDRWN1Tmlib0J0U0tPbnktTFMta2VvNmNQcU9vdUhfN3pqcUl5MUR1amFFdWhhR2xaRWN3Vy1HQWRQMGFIOA?oc=5",
-      "summary": "政府のサイバーセキュリティ対策チームきょう発足 ホワイトハッカー含む140人前後で略称“WISH”&nbsp;&nbsp;TBS NEWS DIG",
-      "date": "2026-12-22",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
-      "title": "経産省所管 サイバーセキュリティ トップガン人材チーム「WISH」立ち上げ（2026年12月22日掲載）｜日テレNEWS NNN - 日テレNEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mcEtuejFLWi1xM3ppd1FtSkpDZFhLSGRoNUJnQmFtNHlrRzZXay1DUFBsalZyZ0lxRUlJOWNzOUFDdWtsbUgxZWVEbG1XNGVXLVV0Tkc5Q1A4OXdKVFFBbEk4b1dJZWh0YVQ1N2V4amZ1X0pWWGxUbHhHY3A?oc=5",
-      "summary": "経産省所管 サイバーセキュリティ トップガン人材チーム「WISH」立ち上げ（2026年12月22日掲載）｜日テレNEWS NNN&nbsp;&nbsp;日テレNEWS NNN",
-      "date": "2026-12-22",
-      "source": "Google News JP",
-      "language": "日本語",
-      "category": "news"
-    },
-    {
       "title": "お知らせ：JPCERT/CC Eyes「SEI CERT Secure Coding Standards日本語版のGitHub移行」",
       "url": "https://blogs.jpcert.or.jp/ja/2026/12/sei-cert-secure-coding-standards-ja-github.html",
       "summary": "",
@@ -512,24 +539,6 @@
       "source": "IPA",
       "language": "日本語",
       "category": "alert"
-    },
-    {
-      "title": "mackerel-agentにおけるアクセス制限不備の脆弱性",
-      "url": "https://jvn.jp/vu/JVNVU96673373/",
-      "summary": "株式会社はてなが提供するmackerel-agentには、アクセス制限不備の脆弱性が存在します。",
-      "date": "2026-12-21",
-      "source": "JVN",
-      "language": "日本語",
-      "category": "vuln"
-    },
-    {
-      "title": "旧iOSで「三井住友銀行アプリ」利用者が被害にあった不正送金についてまとめてみた",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920",
-      "summary": "2026年12月19日以降、三井住友銀行のアプリが何者かに不正操作され、利用者の口座から預金が引き出される被害が相次いで報じられました。ここでは関連する情報をまとめます。 限度額の変更やカードローンの借入を伴う不正送金 兵庫県内の40代会社員の被害が12月19日に報じられ、12月21日には関西在住の40代女性と三木市の30代男性も被害を訴えていると伝えられた。いずれも振込先は本人の知らない口座や企",
-      "date": "2026-12-21",
-      "source": "piyolog",
-      "language": "日本語",
-      "category": "analysis"
     },
     {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -634,15 +643,6 @@
       "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
       "url": "https://isc.sans.edu/diary/rss/33596",
       "summary": "&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
-      "date": "2026-12-17",
-      "source": "SANS ISC",
-      "language": "英語",
-      "category": "analysis"
-    },
-    {
-      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-      "url": "https://isc.sans.edu/diary/rss/33634",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
       "date": "2026-12-17",
       "source": "SANS ISC",
       "language": "英語",
@@ -1139,5 +1139,5 @@
       "category": "news"
     }
   ],
-  "updated": "2026/12/25 10:11:48"
+  "updated": "2026/12/26 10:00:56"
 }
